@@ -85,7 +85,7 @@ Close Flatseal and open **Proton Plus**. Select Heroic, then click on **ProtonGE
 <img width="1080" height="696" alt="image" src="https://github.com/user-attachments/assets/399eded6-79eb-43ea-9ae2-c830d2c57cd9" />
 
 
-Now you may be asking yourself, *"What do I install?"* Well, allegedly the best version for visual novels is ```GE Proton 9-10``` (as newer versions screwed support for older visual novels, but you can try older or newer versions if you have issues with a specific title).
+Now you may be asking yourself, *"What do I install?"* Well, allegedly the best version for visual novels is ```GE Proton 9-12``` (as newer versions screwed support for older visual novels, but you can try older or newer versions if you have issues with a specific title).
 <img width="1080" height="689" alt="image" src="https://github.com/user-attachments/assets/3cb1af74-ed24-473d-8570-88546b7f6cb0" />
 
 (you may need to click on "load more" to see it).
