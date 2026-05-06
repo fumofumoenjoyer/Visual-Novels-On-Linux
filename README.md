@@ -97,7 +97,7 @@ Open Heroic and click on **ADD GAME**. I'm going to add *Majikoi S* with the fan
 <img width="1008" height="1147" alt="image" src="https://github.com/user-attachments/assets/33995acb-10d5-49fb-9ee6-0190e93aa5d4" />
 
 
-1. Click on **Show Wine Settings** and select the Wine version you got (as I said, I'm using GE Proton9-22). The prefix will be created automatically.
+1. Click on **Show Wine Settings** and select the Wine version you got (as I said, I'm using GE Proton9-12). The prefix will be created automatically.
 2. Search for your game executable and add it.
    * **If you need to install the game first:** Use the **RUN INSTALLER FIRST** option. Select your executable and install it preferably somewhere in your home folder, for example `Z:/home/<your username>/Games`.
    * After installing, add the game executable, **NOT** the installer.
