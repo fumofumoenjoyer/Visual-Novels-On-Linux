@@ -142,6 +142,8 @@ To enable Japanese locale, go to the **Advanced** tab on the settings menu, and 
 
 * `LC_ALL=ja_JP.UTF-8`
 * `LANG="ja_JP.UTF-8"`
+  or
+* `LANG=ja_JP.UTF-8`
 
 It should look like this in the settings.
 <img width="863" height="483" alt="image" src="https://github.com/user-attachments/assets/8d730b76-3eb7-46b2-aeff-5fdfbffc1809" />
